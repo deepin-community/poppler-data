@@ -1,5 +1,5 @@
 PACKAGE    = poppler-data
-VERSION    = 0.4.11
+VERSION    = 0.4.12
 distdir    = $(PACKAGE)-$(VERSION)
 prefix     = /usr/local
 datadir    = $(prefix)/share

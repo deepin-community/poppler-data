@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.10.0 FATAL_ERROR)
 
 project(poppler-data NONE)
 
-set(VERSION "0.4.11")
+set(VERSION "0.4.12")
 set(datadir ${CMAKE_INSTALL_PREFIX}/share)
 set(pkgdatadir ${datadir}/poppler)
 
